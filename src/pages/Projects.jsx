@@ -1,6 +1,8 @@
 import { motion } from 'framer-motion'
 
 const projects = [
+  { id: 6, title: 'Story Uploader', category: 'Automation Tool', focus: 'Video Workflow', year: 'Ongoing', tags: ['Python', 'YouTube Data API', 'Meta Graph API'], desc: 'A personal desktop tool for preparing and uploading story videos to YouTube and Facebook Pages using authorized accounts.', result: 'Supports a single-operator video publishing workflow', github: null, live: '/story-uploader.html' },
+  
   {
     id: 1,
     title: 'Card Counting Detection Engine',
