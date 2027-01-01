@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | Stu Uploader</title>
+<style>body{margin:0;background:#11131a;color:#f1f3f8;font:17px/1.6 system-ui,sans-serif}main{max-width:760px;margin:0 auto;padding:64px 24px}a{color:#9bbdff}h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.1}h2{margin-top:2em}p,li{max-width:65ch}nav,footer{margin:24px 0}nav a,footer a{margin-right:20px}</style>
+</head>
+<body>
+<main>
+<nav aria-label="Portfolio"><a href="/story-uploader.html">About the app</a><a href="/projects">Projects</a><a href="/contact">Contact</a></nav>
+<h1>Privacy Policy</h1>
+<p>Effective January 1, 2027</p>
+<p>Stu Uploader (Story Uploader) is a private desktop tool run by Raul Boonstra-Ariza. It uploads and schedules videos for the Scroll Lore YouTube channel and Facebook Page. This policy covers the tool and these information pages. Only the operator uses the tool; the public cannot sign in to it.</p>
+<h2>YouTube API Services</h2>
+<p>The tool uses YouTube API Services to upload videos. The <a href="https://policies.google.com/privacy">Google Privacy Policy</a> explains how Google handles data. Use of the tool is also subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+<h2>What the tool accesses</h2>
+<h3>Google and YouTube</h3>
+<p>The tool requests permission to upload videos to the YouTube account chosen by the operator (the youtube.upload permission). It uses access tokens for that permission; it never sees the Google password. YouTube replies to each upload with the new video's ID. The tool does not ask for the Google account's name, email address, contacts or viewing history.</p>
+<h3>Facebook</h3>
+<p>The tool reads the name, ID and access token of the Scroll Lore Page, the only Page the operator has allowed it to access. It requests pages_show_list, pages_read_engagement and pages_manage_posts to manage posts on that Page. Facebook returns the new video's ID after an upload. The tool does not read messages, comments, follower lists or visitors' profiles.</p>
+<h2>How data is used</h2>
+<p>The tool uses data to connect to the chosen YouTube channel and Facebook Page, upload videos with titles, descriptions, tags and publishing times, and remember which videos have been scheduled so none is posted twice. It is not used for advertising or profiling, and is not sold.</p>
+<p>The tool's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+<h2>Storage and sharing</h2>
+<p>The tool stores files on the operator's computer: a Google refresh token and the app's own client ID and secret; the chosen Facebook Page's ID and access token; and video records with scheduled times, posting marks and Facebook video IDs. New YouTube IDs and links are shown but not saved; older ones are removed on the next run. Short-lived Google access tokens are used while the tool runs and are not saved to a file. The Facebook user token and app secret entered during setup are not saved by the tool. None of this data is stored on this website.</p>
+<p>Google and YouTube receive videos, their details and the Google tokens needed to upload them. Meta receives videos, descriptions, publishing times and the Facebook tokens needed to upload them. Anthropic provides Claude, an AI assistant the operator uses to run the tool; Claude can receive on-screen messages such as video titles, scheduled times, video links and error messages. Video scripts are also sent to Microsoft's text-to-speech service to make voiceovers before uploading; this does not include data from Google or Facebook accounts. Videos become public on YouTube and Facebook when published.</p>
+<h2>Deletion and removing access</h2>
+<p>To request deletion of data held by the tool, email <a href="mailto:StuartAriza@gmail.com">StuartAriza@gmail.com</a> with the subject "Data deletion request" and say which account or Page it concerns. The stored tokens and video records for that account will be deleted within seven days of a request or revoked access.</p>
+<p>Deleting this data does not remove videos already on YouTube or Facebook; delete those on each platform.</p>
+<p>To remove Google access, visit <a href="https://myaccount.google.com/permissions">Google account connections</a>, select Stu Uploader and remove its access.</p>
+<p>On Facebook, open Settings &amp; privacy, then Settings, then Business integrations; choose the app and select Remove.</p>
+<h2>Retention and access checks</h2>
+<p>Stored tokens are kept until deleted or replaced. Facebook video records are kept until the operator deletes them. On a normal run, the tool checks Google access if 14 days have passed since the last successful check. If Google twice reports the sign-in invalid, the tool deletes the saved sign-in and identical spare copies. Temporary errors do not trigger deletion.</p>
+<p>Nothing is checked while the tool is idle. It does not check whether Facebook access was removed; the operator deletes that data by hand.</p>
+<h2>This website</h2>
+<p>These pages are hosted by Netlify, which may process technical information such as visitors' IP addresses to deliver the site. The portfolio's contact page includes a form.</p>
+<h2>Changes and contact</h2>
+<p>Changes to this policy will be posted here with a new effective date. Send privacy questions or complaints to <a href="mailto:StuartAriza@gmail.com">StuartAriza@gmail.com</a>.</p>
+<footer><a href="/story-uploader.html">About the app</a><a href="/projects">Back to projects</a><a href="/contact">Contact</a></footer>
+</main>
+</body>
+</html>
